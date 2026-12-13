@@ -83,6 +83,11 @@ open_to:    [Collaboration, Open Source, Research Initiatives]
 
 ## 🛰️ Featured Builds
 
+### Interactive learning labs
+
+- [Compiler Construction Lab](https://compiler-construction-lab.vercel.app/) — step through derivations, parsing, and intermediate code generation, then try the exercises.
+- [Vertex Margins](https://vertex-margins.vercel.app/) — build graphs, run graph algorithms, and save your work in a browser notebook.
+
 <div align="center">
 
 <table>
